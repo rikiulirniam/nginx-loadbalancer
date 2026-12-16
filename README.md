@@ -1,4 +1,4 @@
-# Tema 9 — API Presensi dengan Nginx Load Balancer
+# API Presensi dengan Nginx Load Balancer
 
 Stack ini berisi satu Nginx dan dua backend identik. Backend memberi respons API statis/mock, menambahkan ID backend pada respons, dan tidak menyimpan data presensi. Tidak ada database.
 
